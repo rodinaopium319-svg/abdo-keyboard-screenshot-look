@@ -1,0 +1,6 @@
+{
+  "name": "AbDo iL PoLiCe",
+  "description": "Fast, lightweight Arabic & English iPhone-style Android IME keyboard with instant shortcut expansion, customizable typing intervals, external USB OTG/Bluetooth keyboard support, and JSON import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
